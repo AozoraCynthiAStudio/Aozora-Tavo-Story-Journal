@@ -35,12 +35,8 @@
 2. 在 Tavo 的插件管理中导入并启用，确认聊天已开启支持插件运行的渲染模式。
 3. 在聊天右侧栏打开「Aozora 故事手记」。整理间隔和保留楼数都能在首页调整。
 
-手记可以独立使用，不需要安装剧情罗盘。整理会额外调用文本模型；如果使用自定义 API，待整理的剧情原文会交给所选的服务处理。
-
-如果现在用的是编号为 2.x 的内部开发包，先保留原安装包和聊天数据：正式版重新从 1.0.0 起算，尚未验证能否直接覆盖较高版本的开发包。
-
 ## English
 
-**Aozora Story Journal** is a standalone long-term memory plug-in for Tavo. It turns past scenes, character relationships, and promises into editable notes, then brings relevant context back when you continue the story. Notes are kept separately for each chat. Story Compass is not required.
+**Aozora Story Journal** is a long-term memory plug-in for Tavo. It turns past scenes, character relationships, and promises into editable notes, then brings relevant context back when you continue the story. Notes are kept separately for each chat.
 
 Requires **Tavo 1.16.0 or later**. Download the `.tpg` from [Releases](https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Story-Journal/releases/latest), import and enable it in Tavo, then open the journal from the chat sidebar. The plug-in interface and package metadata are in Simplified Chinese.
