@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/AozoraCynthiAStudio/Aozora-Tavo-Story-Journal/releases/latest"><strong>下载 .tpg</strong></a>
   &nbsp;·&nbsp; <a href="#快速上手">快速上手</a>
+  &nbsp;·&nbsp; <a href="CHANGELOG.md">更新记录</a>
   &nbsp;·&nbsp; <a href="#english">English</a>
 </p>
 
